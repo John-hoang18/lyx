@@ -120,3 +120,4 @@ Open **Settings > Appearance** to pick a font, size, and light or dark theme. Ed
 Lyx is a product of its independent development team. Windows is a trademark of Microsoft Corporation. Markdown is an open format with no single owner. Refer to the official Lyx release notes for version-specific behavior.
 
 <!-- m:22526f7ed5 -->
+
